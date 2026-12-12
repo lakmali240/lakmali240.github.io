@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lakmali Nadeesha Kumari, Ph.D. | Research Scientist</title>
+<meta name="description" content="Lakmali Nadeesha Kumari, Ph.D.: research scientist in computer vision, generative AI, explainable AI and label-efficient learning. Postdoc at UC Davis, two-time Amazon Applied Scientist Intern, first-author work at MICCAI and IEEE ICIP.">
+<meta name="author" content="Lakmali Nadeesha Kumari">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Lakmali Nadeesha Kumari, Ph.D. | Research Scientist">
+<meta property="og:description" content="Data-efficient, explainable vision and generative models: foundation-model adaptation, diffusion-model safety, active learning and amortized inference.">
+<meta property="og:url" content="https://lakmali240.github.io/">
+<meta property="og:image" content="https://lakmali240.github.io/assets/hero/mypic2.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c1230">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Lakmali Nadeesha Kumari",
+  "alternateName": "R.M.L.N. Kumari",
+  "jobTitle": "Postdoctoral Researcher, Machine Learning",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "University of California, Davis" },
+  "alumniOf": [{ "@type": "CollegeOrUniversity", "name": "University of Kentucky" }, { "@type": "CollegeOrUniversity", "name": "University of Peradeniya" }],
+  "knowsAbout": ["Computer vision", "Generative AI", "Explainable AI", "Agentic AI", "Diffusion models", "Foundation models", "Active learning", "Variational inference"],
+  "url": "https://lakmali240.github.io/",
+  "sameAs": ["https://scholar.google.com/citations?user=rjHK0qsAAAAJ", "https://www.linkedin.com/in/lnadeeshak/", "https://github.com/lakmali240"]
+}
+</script>
+<script>
+  /* Theme before first paint: saved choice, else dark */
+  (function () { var s = localStorage.getItem('theme-mode-v4'); document.documentElement.setAttribute('data-theme', s || 'dark'); })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+/* ================= THEME ================= */
+[data-theme="dark"] {
+  --bg: #0c1230;
+  --bg-2: #141c3f;
+  --card: rgba(22, 31, 66, 0.62);
+  --card-2: rgba(30, 41, 84, 0.75);
+  --stroke: rgba(148, 170, 255, 0.12);
+  --stroke-2: rgba(148, 170, 255, 0.24);
+  --text: #eef2ff;
+  --muted: #a3acc8;
+  --dim: #707a99;
+  --a1: #5b8cff;
+  --a2: #22d3ee;
+  --a3: #a78bfa;
+  --a4: #f472b6;
+  --ok: #34d399;
+  --grid: rgba(140, 165, 255, 0.07);
+  --aurora: 0.55;
+  --nav: rgba(12, 18, 48, 0.78);
+  --thumb: #ffffff;
+  --shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.9);
+}
+[data-theme="light"] {
+  --bg: #f5f7fd;
+  --bg-2: #ffffff;
+  --card: rgba(255, 255, 255, 0.78);
+  --card-2: rgba(255, 255, 255, 0.95);
+  --stroke: rgba(15, 23, 42, 0.08);
+  --stroke-2: rgba(15, 23, 42, 0.16);
+  --text: #0e1426;
+  --muted: #4d5672;
+  --dim: #7a829c;
+  --a1: #2f5fe8;
+  --a2: #0891b2;
+  --a3: #7c3aed;
+  --a4: #db2777;
+  --ok: #059669;
+  --grid: rgba(15, 23, 42, 0.05);
+  --aurora: 0.3;
+  --nav: rgba(255, 255, 255, 0.82);
+  --thumb: #ffffff;
+  --shadow: 0 20px 50px -30px rgba(30, 41, 90, 0.35);
+}
+:root {
+  --grad: linear-gradient(120deg, var(--a1), var(--a2) 45%, var(--a3));
+  --grad-soft: linear-gradient(120deg, color-mix(in srgb, var(--a1) 16%, transparent), color-mix(in srgb, var(--a3) 16%, transparent));
+  --display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --body: 'Inter', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  --r: 16px;
+  --max: 1120px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: var(--a1); text-decoration: none; }
+a:hover { color: var(--a2); }
+:focus-visible { outline: 2px solid var(--a2); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--display); letter-spacing: -0.015em; }
+p { margin: 0; }
+img { max-width: 100%; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--a1); color: #fff; padding: 8px 12px; border-radius: 8px; z-index: 100; }
+.skip:focus { left: 8px; }
+.container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+/* ================= BACKGROUND =================
+   Layers: slow aurora ribbons, a perspective grid that fades out,
+   a fine star field and a light grain. All CSS, no canvas. */
+.bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.aurora { position: absolute; inset: -20%; filter: blur(70px) saturate(140%); opacity: var(--aurora); }
+.aurora span { position: absolute; border-radius: 50%; mix-blend-mode: screen; will-change: transform; }
+[data-theme="light"] .aurora span { mix-blend-mode: multiply; }
+.aurora .r1 { width: 55vw; height: 38vw; left: 8%; top: 4%; background: radial-gradient(closest-side, var(--a1), transparent); animation: float1 28s ease-in-out infinite alternate; }
+.aurora .r2 { width: 48vw; height: 34vw; right: 4%; top: 14%; background: radial-gradient(closest-side, var(--a3), transparent); animation: float2 34s ease-in-out infinite alternate; }
+.aurora .r3 { width: 42vw; height: 30vw; left: 30%; top: 46%; background: radial-gradient(closest-side, var(--a2), transparent); opacity: .7; animation: float3 40s ease-in-out infinite alternate; }
+.aurora .r4 { width: 30vw; height: 22vw; left: 2%; bottom: 0; background: radial-gradient(closest-side, var(--a4), transparent); opacity: .35; animation: float2 46s ease-in-out infinite alternate-reverse; }
+@keyframes float1 { to { transform: translate(12vw, 8vh) rotate(18deg) scale(1.15); } }
+@keyframes float2 { to { transform: translate(-14vw, 10vh) rotate(-14deg) scale(.9); } }
+@keyframes float3 { to { transform: translate(8vw, -12vh) rotate(10deg) scale(1.2); } }
+.gridplane { position: absolute; left: -50%; right: -50%; bottom: -10%; height: 70vh; transform: perspective(600px) rotateX(62deg); transform-origin: bottom;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 56px 56px;
+  mask-image: linear-gradient(to top, #000 0%, transparent 85%); -webkit-mask-image: linear-gradient(to top, #000 0%, transparent 85%);
+  animation: gridmove 14s linear infinite; }
+@keyframes gridmove { to { background-position: 0 56px, 0 0; } }
+.stars { position: absolute; inset: 0; opacity: .55;
+  background-image: radial-gradient(1px 1px at 12% 18%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 72% 12%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 38% 64%, #cfe0ff 50%, transparent 51%), radial-gradient(1px 1px at 86% 48%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 22% 82%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 58% 30%, #bfeaff 50%, transparent 51%), radial-gradient(1px 1px at 92% 86%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 5% 55%, #fff 50%, transparent 51%);
+  background-size: 640px 640px; animation: twinkle 6s ease-in-out infinite alternate; }
+[data-theme="light"] .stars { display: none; }
+@keyframes twinkle { from { opacity: .3; } to { opacity: .65; } }
+.grain { position: absolute; inset: 0; opacity: .05; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.vignette { position: absolute; inset: 0; background: radial-gradient(ellipse 120% 80% at 50% 30%, transparent 40%, color-mix(in srgb, var(--bg) 85%, transparent) 100%); }
+
+.progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--grad); z-index: 70; box-shadow: 0 0 12px var(--a2); }
+
+/* ================= NAV ================= */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 60; transition: background .3s, box-shadow .3s, border-color .3s; border-bottom: 1px solid transparent; }
+.nav.scrolled { background: var(--nav); backdrop-filter: blur(16px) saturate(150%); -webkit-backdrop-filter: blur(16px) saturate(150%); border-bottom-color: var(--stroke); box-shadow: 0 10px 30px -20px rgba(0,0,0,.6); }
+.nav-in { max-width: 1240px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; gap: 20px; }
+.brand { font-family: var(--display); font-weight: 700; font-size: 19px; background: linear-gradient(90deg, var(--a1), var(--a2), var(--a3), var(--a1)); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 6s linear infinite; white-space: nowrap; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+.nav-links { display: flex; gap: 22px; margin-left: auto; list-style: none; padding: 0; margin-top: 0; margin-bottom: 0; }
+.nav-links a { position: relative; color: var(--text); font-size: 14px; font-weight: 500; opacity: .82; padding: 4px 0; transition: opacity .2s, color .2s; }
+.nav-links a::after { content: ""; position: absolute; left: 0; bottom: -2px; height: 2px; width: 0; background: var(--grad); border-radius: 2px; transition: width .3s; }
+.nav-links a:hover, .nav-links a.active { opacity: 1; color: var(--a1); }
+.nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+.icon-btn { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--stroke); background: var(--card); color: var(--text); display: inline-grid; place-items: center; cursor: pointer; font-size: 16px; transition: border-color .2s, transform .2s; }
+.icon-btn:hover { border-color: var(--a1); transform: translateY(-1px); }
+.menu-btn { display: none; }
+.mobile-menu { display: none; }
+
+/* ================= SHARED ================= */
+section { position: relative; padding: 96px 0; }
+.sec-title { text-align: center; margin-bottom: 48px; }
+.sec-title .kicker { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; color: var(--a2); text-transform: uppercase; }
+.sec-title h2 { font-size: clamp(32px, 4.4vw, 46px); font-weight: 700; margin-top: 6px; }
+.sec-title .bar { width: 80px; height: 4px; border-radius: 4px; margin: 14px auto 14px; background: linear-gradient(90deg, var(--a1), var(--a3), transparent); }
+.sec-title p { color: var(--muted); max-width: 640px; margin: 0 auto; font-size: 17px; }
+.g { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.card { position: relative; background: var(--card); border: 1px solid var(--stroke); border-radius: var(--r); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: var(--shadow); transition: transform .45s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .3s; }
+.card.lift:hover { transform: translateY(-6px); border-color: color-mix(in srgb, var(--a1) 45%, transparent); box-shadow: 0 24px 50px -24px color-mix(in srgb, var(--a1) 55%, transparent); }
+.glow::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s; background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--a1) 14%, transparent), transparent 60%); }
+.glow:hover::before { opacity: 1; }
+.gicon { flex: none; display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: var(--grad); color: #fff; font-size: 22px; box-shadow: 0 14px 30px -12px color-mix(in srgb, var(--a1) 80%, transparent); transition: transform .5s; }
+.card:hover .gicon { transform: scale(1.08) rotate(-4deg); }
+.btn { display: inline-flex; align-items: center; gap: 9px; padding: 12px 22px; border-radius: 12px; font-weight: 600; font-size: 15px; border: 2px solid var(--a1); color: var(--a1); background: transparent; cursor: pointer; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.btn:hover { transform: translateY(-2px) scale(1.02); background: var(--a1); color: #fff; box-shadow: 0 16px 34px -14px var(--a1); }
+.btn.primary { background: var(--grad); border-color: transparent; color: #fff; box-shadow: 0 14px 30px -14px var(--a1); }
+.btn.primary:hover { color: #fff; filter: brightness(1.08); }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.tags span { font-family: var(--mono); font-size: 11.5px; color: var(--muted); padding: 3px 9px; border-radius: 7px; background: color-mix(in srgb, var(--a1) 9%, transparent); border: 1px solid var(--stroke); }
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+.no-js .reveal { opacity: 1; transform: none; }
+
+/* ================= HERO ================= */
+.hero { min-height: min(100vh, 1000px); display: flex; align-items: center; justify-content: center; padding: 100px 0 80px; text-align: center; }
+.avatar { width: 200px; height: 200px; margin: 0 auto 26px; border-radius: 50%; padding: 4px; position: relative; background: conic-gradient(from 0deg, var(--a1), var(--a2), var(--a3), var(--a4), var(--a1)); animation: spin 9s linear infinite; box-shadow: 0 0 70px -10px color-mix(in srgb, var(--a1) 70%, transparent); }
+.avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; border: 5px solid var(--bg); background: var(--bg-2); animation: spin 9s linear infinite reverse; }
+.avatar::after { content: ""; position: absolute; inset: -18px; border-radius: 50%; border: 1px dashed color-mix(in srgb, var(--a2) 40%, transparent); animation: spin 40s linear infinite reverse; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.hello { font-size: clamp(30px, 4.6vw, 50px); font-weight: 600; min-height: 1.3em; }
+.hello .nm { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.type-caret { display: inline-block; width: 3px; height: .95em; background: var(--a2); margin-left: 4px; vertical-align: -0.1em; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.role { font-family: var(--display); font-size: clamp(22px, 3vw, 34px); font-weight: 600; margin-top: 14px; }
+.role .g { font-weight: 700; }
+.sub { color: var(--muted); font-size: clamp(17px, 2vw, 22px); font-weight: 300; margin-top: 8px; }
+.rot { color: var(--muted); font-size: 17px; margin-top: 10px; font-family: var(--mono); }
+.rot b { color: var(--text); font-weight: 500; }
+.status { display: inline-flex; align-items: center; gap: 9px; margin-top: 22px; font-size: 15px; font-weight: 600; color: var(--ok); padding: 7px 16px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--ok) 35%, transparent); background: color-mix(in srgb, var(--ok) 10%, transparent); }
+.status i { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); animation: ping 2s infinite; }
+@keyframes ping { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 60%, transparent); } 70% { box-shadow: 0 0 0 9px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+.hero .actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 30px; }
+.socials { display: flex; gap: 12px; justify-content: center; margin-top: 26px; }
+.socials a { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 19px; color: var(--text); background: var(--card); border: 1px solid var(--stroke); transition: transform .25s, border-color .25s, color .25s, box-shadow .25s; }
+.socials a:hover { transform: translateY(-3px) scale(1.06); color: var(--a1); border-color: var(--a1); box-shadow: 0 12px 26px -12px var(--a1); }
+.scroll-ind { position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%); color: var(--dim); font-size: 22px; animation: bob 2s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translate(-50%, 8px); } }
+
+/* ================= ABOUT ================= */
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 26px; margin-bottom: 34px; }
+.chips span { display: inline-flex; align-items: center; gap: 8px; font-size: 14.5px; color: var(--muted); font-weight: 500; }
+.chips i { color: var(--a1); font-size: 17px; }
+.chips b { color: var(--text); font-weight: 600; }
+.about-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 22px; }
+.bio { padding: 32px; font-size: 16.5px; color: color-mix(in srgb, var(--text) 86%, transparent); }
+.bio p + p { margin-top: 14px; }
+.bio strong { color: var(--text); }
+.news { padding: 26px; }
+.news h3 { font-size: 18px; display: flex; align-items: center; gap: 9px; margin-bottom: 14px; }
+.news h3 i { color: var(--a2); }
+.news ol { list-style: none; margin: 0; padding: 0 0 0 16px; border-left: 2px solid var(--stroke-2); }
+.news li { position: relative; padding: 0 0 15px 6px; font-size: 14.5px; color: var(--muted); }
+.news li::before { content: ""; position: absolute; left: -24px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--a1); }
+.news li:first-child::before { background: var(--a1); box-shadow: 0 0 0 4px color-mix(in srgb, var(--a1) 25%, transparent); }
+.news time { display: block; font-family: var(--mono); font-size: 11.5px; color: var(--a2); letter-spacing: .04em; }
+.metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 22px; }
+.metric { padding: 22px; text-align: center; }
+.metric .num { font-family: var(--display); font-size: 36px; font-weight: 700; line-height: 1.1; }
+.metric .num small { font-size: 15px; font-weight: 600; color: var(--muted); margin-left: 3px; }
+.metric p { font-size: 13.5px; color: var(--muted); margin-top: 6px; }
+.metric .src { display: inline-block; margin-top: 10px; font-family: var(--mono); font-size: 11px; color: var(--a2); }
+
+/* ================= RESEARCH ================= */
+.research { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+.rcard { padding: 28px; grid-column: span 2; }
+.rcard.wide { grid-column: span 3; }
+.rcard h3 { font-size: 20px; margin: 18px 0 8px; transition: color .3s; }
+.rcard:hover h3 { color: var(--a1); }
+.rcard p { color: var(--muted); font-size: 15px; }
+.rcard .new-tag { position: absolute; top: 18px; right: 18px; font-family: var(--mono); font-size: 10.5px; color: var(--ok); border: 1px solid color-mix(in srgb, var(--ok) 40%, transparent); padding: 2px 8px; border-radius: 999px; }
+
+/* ================= EXPERIENCE ================= */
+.xp-group + .xp-group { margin-top: 52px; }
+.xp-group > h3 { display: flex; align-items: center; gap: 12px; font-size: 24px; margin-bottom: 22px; }
+.xp-group > h3 i { color: var(--a1); font-size: 24px; }
+.xp-list { display: grid; gap: 18px; }
+.xp { padding: 26px 28px; display: grid; grid-template-columns: 60px 1fr; gap: 20px; }
+.logo { width: 60px; height: 60px; border-radius: 14px; background: #fff; border: 1px solid var(--stroke); display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 17px; color: #13204a; letter-spacing: -.02em; box-shadow: 0 8px 18px -10px rgba(0,0,0,.5); }
+.logo.amz { color: #232f3e; font-size: 26px; }
+.logo.ucd { color: #022851; background: linear-gradient(180deg, #fff 60%, #ffbf00 60%); }
+.logo.uky { color: #fff; background: #0033a0; }
+.logo.syn { color: #6b2c91; }
+.logo.upd { color: #7a0019; }
+.xp-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.xp-title { font-family: var(--display); font-size: 19px; font-weight: 600; transition: color .3s; }
+.xp:hover .xp-title { color: var(--a1); }
+.xp-org { font-size: 15px; font-weight: 500; margin-top: 2px; color: var(--muted); }
+.xp-org a { color: var(--text); border-bottom: 1px dashed color-mix(in srgb, var(--a1) 60%, transparent); }
+.xp-org a:hover { color: var(--a1); }
+.date { font-family: var(--mono); font-size: 12px; color: var(--a1); background: color-mix(in srgb, var(--a1) 12%, transparent); border: 1px solid color-mix(in srgb, var(--a1) 25%, transparent); padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.date.now { color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, transparent); border-color: color-mix(in srgb, var(--ok) 30%, transparent); }
+.xp ul { margin: 12px 0 0; padding-left: 18px; color: color-mix(in srgb, var(--text) 82%, transparent); font-size: 15px; }
+.xp li { margin: 5px 0; }
+.xp li::marker { color: var(--a1); }
+.xp li b { color: var(--text); font-weight: 600; }
+.xp .note { font-size: 14.5px; color: var(--muted); margin-top: 8px; }
+
+/* ================= PUBLICATIONS ================= */
+.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 5px; border-radius: 14px; background: var(--card); border: 1px solid var(--stroke); width: fit-content; margin: 0 auto 28px; }
+.filters button { font: 600 13.5px var(--body); padding: 9px 16px; border-radius: 10px; border: 0; background: transparent; color: var(--muted); cursor: pointer; transition: .2s; }
+.filters button:hover { color: var(--text); }
+.filters button[aria-pressed="true"] { color: #fff; background: var(--grad); box-shadow: 0 6px 18px -8px var(--a1); }
+.filters .count { font-family: var(--mono); font-size: 11px; opacity: .75; margin-left: 5px; }
+.pub { display: grid; grid-template-columns: 240px 1fr; gap: 24px; padding: 20px; margin-bottom: 16px; align-items: start; }
+.pub[hidden] { display: none; }
+.thumb { width: 240px; aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden; border: 1px solid var(--stroke); background: var(--thumb); padding: 6px; display: flex; align-items: center; justify-content: center; color: #8a93b0; font-size: 28px; }
+.thumb.empty { background: var(--grad-soft); color: var(--dim); }
+.thumb img { width: 100%; height: 100%; object-fit: contain; display: block; transition: transform .5s; }
+.pub:hover .thumb img { transform: scale(1.03); }
+.pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+.badge { font-family: var(--mono); font-size: 11px; font-weight: 500; padding: 3px 9px; border-radius: 999px; letter-spacing: .02em; }
+.t-conf { color: var(--a1); background: color-mix(in srgb, var(--a1) 14%, transparent); }
+.t-jour { color: var(--a3); background: color-mix(in srgb, var(--a3) 14%, transparent); }
+.t-pre { color: var(--a2); background: color-mix(in srgb, var(--a2) 14%, transparent); }
+.t-poster { color: var(--a4); background: color-mix(in srgb, var(--a4) 14%, transparent); }
+.t-abs { color: var(--ok); background: color-mix(in srgb, var(--ok) 14%, transparent); }
+.yr { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+.pub-title { font-family: var(--display); font-size: 17.5px; font-weight: 600; line-height: 1.35; transition: color .3s; }
+.pub:hover .pub-title { color: var(--a1); }
+.pub-authors { font-size: 14px; color: var(--muted); margin-top: 5px; }
+.pub-authors strong { color: var(--text); }
+.pub-venue { font-size: 14px; font-style: italic; color: var(--dim); margin-top: 2px; }
+.pub-result { display: flex; gap: 9px; margin-top: 10px; font-size: 14px; color: color-mix(in srgb, var(--text) 85%, transparent); background: color-mix(in srgb, var(--a1) 7%, transparent); border: 1px solid var(--stroke); border-radius: 10px; padding: 8px 12px; }
+.pub-result i { color: var(--ok); }
+.pub-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.pub-links a { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 9px; border: 1px solid var(--stroke-2); color: var(--text); transition: .2s; }
+.pub-links a:hover { border-color: var(--a1); color: #fff; background: var(--a1); }
+.scholar-note { text-align: center; margin-top: 24px; color: var(--muted); font-size: 15px; }
+
+/* ================= SKILLS ================= */
+.skills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.skill { padding: 28px 24px; text-align: center; }
+.skill .gicon { width: 62px; height: 62px; border-radius: 50%; font-size: 26px; }
+.skill h3 { font-size: 19px; margin: 18px 0 14px; transition: color .3s; }
+.skill:hover h3 { color: var(--a1); }
+.skill .tags { justify-content: center; margin-top: 0; }
+
+/* ================= LEADERSHIP ================= */
+.lead { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.lcard { padding: 26px; }
+.lcard .top { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+.lcard h3 { font-size: 18px; line-height: 1.3; transition: color .3s; }
+.lcard:hover h3 { color: var(--a1); }
+.lcard .where { font-size: 13.5px; color: var(--dim); margin-top: 2px; }
+.lcard p { font-size: 14.5px; color: var(--muted); }
+
+/* ================= CV ================= */
+.cv-card { padding: 34px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; max-width: 880px; margin: 0 auto; overflow: hidden; }
+.cv-card::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--a3) 35%, transparent), transparent); pointer-events: none; }
+.cv-left { display: flex; align-items: center; gap: 20px; }
+.cv-left h3 { font-size: 22px; }
+.cv-left p { color: var(--muted); font-size: 14.5px; margin-top: 3px; }
+.cv-actions { display: flex; gap: 12px; flex-wrap: wrap; position: relative; z-index: 1; }
+
+/* ================= GALLERY ================= */
+.gallery { position: relative; }
+.track { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 40px) / 3); gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 6px 2px 18px; scrollbar-width: none; }
+.track::-webkit-scrollbar { display: none; }
+.shot { position: relative; margin: 0; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; scroll-snap-align: start; border: 1px solid var(--stroke); background: var(--bg-2); box-shadow: var(--shadow); }
+.shot img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; transition: transform .7s cubic-bezier(.2,.8,.2,1); }
+.shot:hover img { transform: scale(1.07); }
+.shot figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 50px 18px 16px; color: #fff; background: linear-gradient(to top, rgba(6, 10, 30, .88), transparent); font-size: 13.5px; }
+.shot figcaption b { display: block; font-family: var(--display); font-size: 16.5px; }
+.gal-btn { position: absolute; top: calc(50% - 30px); width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--stroke-2); background: var(--nav); color: var(--text); font-size: 18px; display: grid; place-items: center; cursor: pointer; backdrop-filter: blur(10px); z-index: 2; transition: .2s; }
+.gal-btn:hover { background: var(--a1); color: #fff; border-color: var(--a1); }
+.gal-btn.prev { left: -20px; }
+.gal-btn.next { right: -20px; }
+
+/* ================= CONTACT ================= */
+.contact { display: grid; grid-template-columns: 1fr 1.2fr; gap: 22px; }
+.cinfo { padding: 30px; }
+.cinfo h3 { font-size: 22px; }
+.cinfo > p { color: var(--muted); margin: 8px 0 22px; font-size: 15px; }
+.crow { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 1px solid var(--stroke); }
+.crow .ic { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--grad-soft); color: var(--a1); font-size: 18px; flex: none; }
+.crow .k { font-size: 12px; color: var(--dim); font-family: var(--mono); letter-spacing: .04em; }
+.crow .v { font-weight: 500; font-size: 15px; color: var(--text); }
+.crow a.v:hover { color: var(--a1); }
+.copy { margin-left: auto; font: 600 12px var(--body); color: var(--a1); background: transparent; border: 1px solid var(--stroke-2); padding: 5px 10px; border-radius: 8px; cursor: pointer; }
+.copy:hover { border-color: var(--a1); }
+.cform { padding: 30px; display: grid; gap: 14px; }
+.cform h3 { font-size: 22px; margin-bottom: 4px; }
+.cform label { font-size: 13.5px; font-weight: 600; color: var(--muted); display: grid; gap: 6px; }
+.cform input, .cform textarea { font: 15px var(--body); color: var(--text); background: color-mix(in srgb, var(--bg) 55%, transparent); border: 1px solid var(--stroke-2); border-radius: 10px; padding: 11px 13px; outline: none; transition: border-color .2s, box-shadow .2s; }
+.cform textarea { min-height: 130px; resize: vertical; }
+.cform input:focus, .cform textarea:focus { border-color: var(--a1); box-shadow: 0 0 0 3px color-mix(in srgb, var(--a1) 22%, transparent); }
+.cform .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.cform .btn { justify-content: center; }
+footer { position: relative; z-index: 1; border-top: 1px solid var(--stroke); background: color-mix(in srgb, var(--bg-2) 50%, transparent); backdrop-filter: blur(10px); padding: 26px 0; text-align: center; color: var(--dim); font-size: 14px; }
+
+/* ================= CUSTOM ICONS + ILLUSTRATIONS ================= */
+.ico { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; display: block; }
+.gicon .ico { width: 26px; height: 26px; }
+.skill .gicon .ico { width: 30px; height: 30px; }
+.gicon { background: linear-gradient(145deg, color-mix(in srgb, var(--a1) 22%, transparent), color-mix(in srgb, var(--a3) 18%, transparent)); color: var(--a2); border: 1px solid color-mix(in srgb, var(--a1) 35%, transparent); box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 14px 30px -16px var(--a1); }
+[data-theme="light"] .gicon { color: var(--a1); }
+.hico { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; color: var(--a2); background: var(--grad-soft); border: 1px solid var(--stroke-2); }
+.hico .ico { width: 22px; height: 22px; }
+[data-theme="light"] .hico { color: var(--a1); }
+
+/* gradient border that lights up on hover */
+.card.lift::after { content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px; pointer-events: none; opacity: 0; transition: opacity .35s;
+  background: linear-gradient(135deg, var(--a1), transparent 35%, transparent 65%, var(--a3));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.card.lift:hover::after { opacity: 1; }
+
+/* research cards */
+.research { grid-template-columns: repeat(6, 1fr); }
+.rcard { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.rcard.wide { display: grid; grid-template-columns: 46% 1fr; }
+.rcard .rbody { padding: 22px 24px 24px; }
+.rcard.wide .rbody { padding: 26px 26px 26px 6px; display: flex; flex-direction: column; justify-content: center; }
+.rcard h3 { margin: 8px 0 8px; }
+.art { position: relative; margin: 14px 14px 0; height: 156px; border-radius: 12px; border: 1px solid var(--stroke); overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--a1) 14%, transparent), transparent 70%), color-mix(in srgb, var(--bg) 55%, transparent); }
+.rcard.wide .art { height: auto; min-height: 200px; margin: 14px; }
+.art::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 16px 16px; }
+.art svg { position: absolute; inset: 0; width: 100%; height: 100%; padding: 10px; }
+.art .s { fill: none; stroke: url(#lg); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.art .s.thin { stroke-width: 1.5; }
+.art .s.thick { stroke-width: 4; }
+.art .f { fill: url(#lgf); }
+.art .frame { fill: none; stroke: var(--stroke-2); stroke-width: 1.4; }
+.art .half { fill: color-mix(in srgb, var(--a2) 6%, transparent); stroke: var(--stroke-2); stroke-width: 1.4; stroke-dasharray: 3 3; }
+.art .noise-fill { fill: url(#noise); }
+.art .panel, .art .shield, .art .glass { fill: color-mix(in srgb, var(--bg-2) 85%, transparent); }
+.art .node { fill: color-mix(in srgb, var(--bg-2) 85%, transparent); stroke: var(--stroke-2); stroke-width: 1.4; }
+.art .hollow circle { fill: none; stroke: var(--dim); stroke-width: 1.3; }
+.art .dot circle, .art .dotc { fill: var(--a2); }
+.art .pulse { fill: var(--a4); }
+.art .ring { fill: none; stroke: var(--a4); stroke-width: 1.5; transform-box: fill-box; transform-origin: center; animation: ringpulse 2.2s ease-out infinite; }
+@keyframes ringpulse { from { transform: scale(.4); opacity: 1; } to { transform: scale(1.5); opacity: 0; } }
+.art .link path { fill: none; stroke: var(--a2); stroke-width: 1.5; stroke-dasharray: 4 4; animation: flow 1.2s linear infinite; opacity: .8; }
+@keyframes flow { to { stroke-dashoffset: -16; } }
+.art .axis { stroke: var(--stroke-2); stroke-width: 1.4; }
+.art .tick path { stroke: var(--dim); stroke-width: 1.6; stroke-linecap: round; }
+.art .tick.on path { stroke: var(--a4); stroke-width: 2.4; }
+.art .curve { fill: none; stroke-width: 2; }
+.art .curve.c1 { stroke: var(--a1); fill: color-mix(in srgb, var(--a1) 14%, transparent); }
+.art .curve.c2 { stroke: var(--a2); fill: color-mix(in srgb, var(--a2) 12%, transparent); }
+.art .curve.c3 { stroke: var(--a3); fill: color-mix(in srgb, var(--a3) 14%, transparent); }
+.art .lbl { font: 500 8px var(--mono); fill: var(--muted); }
+.rmeta { display: flex; align-items: center; gap: 10px; }
+.rnum { font-family: var(--display); font-weight: 700; font-size: 13px; color: transparent; background: var(--grad); -webkit-background-clip: text; background-clip: text; }
+.rkind { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
+.rcard .new-tag { z-index: 2; top: 24px; right: 24px; background: color-mix(in srgb, var(--bg) 70%, transparent); }
+@media (max-width: 980px) { .rcard.wide { display: flex; } .rcard.wide .art { min-height: 0; height: 170px; margin: 14px 14px 0; } .rcard.wide .rbody { padding: 22px 24px 24px; } }
+
+.xp .proj { margin-top: 10px; font-size: 13px; font-family: var(--mono); color: var(--a2); letter-spacing: .02em; }
+.metric-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.metric-row span { display: flex; flex-direction: column; min-width: 120px; padding: 9px 13px; border-radius: 11px; border: 1px solid var(--stroke); background: color-mix(in srgb, var(--a1) 7%, transparent); font-size: 12px; color: var(--muted); line-height: 1.35; }
+.metric-row b { font-family: var(--display); font-size: 19px; color: transparent; background: var(--grad); -webkit-background-clip: text; background-clip: text; }
+a.plain { color: inherit; } a.plain:hover { color: var(--a1); }
+.creds { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 20px; }
+.cred { display: inline-flex; align-items: center; gap: 8px; padding: 8px 15px; border-radius: 999px; font-size: 14.5px; color: var(--muted); background: var(--card); border: 1px solid var(--stroke-2); backdrop-filter: blur(10px); transition: transform .25s, border-color .25s; }
+.cred:hover { transform: translateY(-2px); border-color: var(--a1); }
+.cred b { color: var(--text); font-weight: 600; }
+.cred .ico { width: 17px; height: 17px; color: var(--a2); }
+.cred.amz { border-color: color-mix(in srgb, #ff9900 45%, transparent); background: linear-gradient(120deg, color-mix(in srgb, #ff9900 12%, transparent), var(--card)); }
+.cred.amz .ico { color: #ff9900; }
+.cred em { font-style: normal; font-family: var(--mono); font-size: 12px; color: #ff9900; }
+.pitch { max-width: 760px; margin: 20px auto 0; font-size: clamp(16px, 1.6vw, 18.5px); color: var(--muted); line-height: 1.7; }
+.pitch b { color: var(--text); font-weight: 600; }
+.rot { margin-top: 14px; }
+.rot-k { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin-right: 6px; }
+.rot b { color: transparent; background: var(--grad); -webkit-background-clip: text; background-clip: text; font-weight: 600; }
+.rot-caret { display: inline-block; width: 2px; height: 1em; background: var(--a2); margin-left: 3px; vertical-align: -0.15em; animation: blink 1s steps(1) infinite; }
+.hero .status { margin-top: 20px; }
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1100px) {
+  .nav-links { gap: 16px; }
+  .nav-links a { font-size: 13.5px; }
+}
+@media (max-width: 980px) {
+  .nav-links { display: none; }
+  .menu-btn { display: inline-grid; }
+  .nav-tools { margin-left: auto; }
+  .mobile-menu.open { display: block; background: var(--nav); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--stroke); padding: 8px 24px 16px; }
+  .mobile-menu a { display: block; padding: 10px 0; color: var(--text); border-bottom: 1px solid var(--stroke); font-weight: 500; }
+  .about-grid, .contact { grid-template-columns: 1fr; }
+  .metrics { grid-template-columns: repeat(2, 1fr); }
+  .research { grid-template-columns: 1fr 1fr; }
+  .rcard, .rcard.wide { grid-column: span 1; }
+  .skills { grid-template-columns: 1fr 1fr; }
+  .lead { grid-template-columns: 1fr 1fr; }
+  .track { grid-auto-columns: calc((100% - 20px) / 2); }
+}
+@media (max-width: 640px) {
+  section { padding: 72px 0; }
+  .container { padding: 0 18px; }
+  .avatar { width: 184px; height: 184px; }
+  .research, .skills, .lead, .metrics { grid-template-columns: 1fr; }
+  .pub { grid-template-columns: 1fr; }
+  .thumb { width: 100%; }
+  .xp { grid-template-columns: 1fr; gap: 12px; padding: 22px; }
+  .logo { width: 48px; height: 48px; font-size: 14px; }
+  .track { grid-auto-columns: 82%; }
+  .gal-btn { display: none; }
+  .cform .row2 { grid-template-columns: 1fr; }
+  .hero .actions .btn { width: 100%; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+@media print {
+  .bg, .nav, .progress, .filters, .actions, .socials, .scroll-ind, .gal-btn, .cform { display: none !important; }
+  .reveal { opacity: 1; transform: none; }
+  .pub[hidden] { display: grid !important; }
+}
+</style>
+</head>
+
+<body class="no-js">
+<a class="skip" href="#about">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--a1)"/><stop offset=".5" style="stop-color:var(--a2)"/><stop offset="1" style="stop-color:var(--a3)"/></linearGradient>
+    <linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--a1);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--a3);stop-opacity:.18"/></linearGradient>
+    <radialGradient id="heat"><stop offset="0" stop-color="#fbbf24" stop-opacity=".95"/><stop offset=".45" stop-color="#f472b6" stop-opacity=".6"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <linearGradient id="heatbar" x1="0" x2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset=".5" stop-color="#f472b6"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <pattern id="noise" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".9" style="fill:var(--a2)" opacity=".7"/><circle cx="4.5" cy="4" r=".7" style="fill:var(--a3)" opacity=".6"/></pattern>
+  </defs>
+  <symbol id="i-seg" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M8 14c-.4-3 1.8-6 4.6-6 2.5 0 3.9 2 3.4 4.4-.5 2.6-2.6 3.8-4.7 3.8-1.8 0-3.1-.7-3.3-2.2z"/><circle cx="11.5" cy="11.5" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></symbol>
+  <symbol id="i-gpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2.5"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+  <symbol id="i-mentor" viewBox="0 0 24 24"><circle cx="8.5" cy="7" r="3"/><path d="M3 20c0-3.3 2.5-6 5.5-6 1.6 0 3 .7 4 1.9"/><path d="M15 15.5l3-3 3 3M18 12.5V21"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3"/><circle cx="5" cy="10" r="2.2"/><circle cx="19" cy="10" r="2.2"/><path d="M7 20c0-2.8 2.2-5 5-5s5 2.2 5 5M1.8 18.5c.3-2 1.6-3.6 3.2-3.6M22.2 18.5c-.3-2-1.6-3.6-3.2-3.6"/></symbol>
+  <symbol id="i-teach" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l2.5-4M16 20l-2.5-4M7 8.5h6M7 11.5h9"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 3.5V8h-4.5"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3M12 13v4M8.5 20.5h7M10 17h4v3.5h-4z"/></symbol>
+  <symbol id="i-present" viewBox="0 0 24 24"><rect x="3.5" y="3" width="17" height="11" rx="1.5"/><path d="M7.5 10.5l3-3 2.5 2 3.5-4"/><path d="M12 14v3.5M8 21l4-3.5 4 3.5"/></symbol>
+  <symbol id="i-cv" viewBox="0 0 24 24"><path d="M6 3h8.5L19 7.5V21H6z"/><path d="M14 3v5h5"/><circle cx="12.5" cy="11.5" r="2"/><path d="M9 17.5c.5-1.7 1.9-2.8 3.5-2.8s3 1.1 3.5 2.8"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5.2 9.2A1.9 1.9 0 0 0 6.5 21h11a1.9 1.9 0 0 0 1.7-2.8L14 9V3"/><path d="M7.3 15h9.4"/><circle cx="11" cy="18" r=".8" fill="currentColor" stroke="none"/><circle cx="14" cy="17.2" r=".6" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12.5h18M11 12.5v2h2v-2"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></symbol>
+</svg>
+
+<div class="bg" aria-hidden="true">
+  <div class="aurora"><span class="r1"></span><span class="r2"></span><span class="r3"></span><span class="r4"></span></div>
+  <div class="stars"></div>
+  <div class="gridplane"></div>
+  <div class="vignette"></div>
+  <div class="grain"></div>
+</div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top">Lakmali Nadeesha Kumari</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#cv">CV</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch color theme"><i class="bi bi-sun"></i></button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><i class="bi bi-list"></i></button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#leadership">Leadership</a><a href="#cv">CV</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-label="Introduction">
+  <div class="container">
+    <div class="avatar reveal"><img src="assets/hero/mypic2.png" alt="Lakmali Nadeesha Kumari" loading="eager"></div>
+    <h1 class="hello" aria-label="Hi, I'm Lakmali Nadeesha!"><span id="t1" aria-hidden="true"></span><span class="nm" id="t2" aria-hidden="true"></span><span class="type-caret" aria-hidden="true"></span></h1>
+    <p class="role reveal">Research Scientist in <span class="g">Computer Vision &amp; Generative AI</span></p>
+    <div class="creds reveal">
+      <span class="cred"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg>Postdoc @ <b>UC Davis</b></span>
+      <span class="cred amz"><svg class="ico" aria-hidden="true"><use href="#i-brief"/></svg>Ex-Applied Scientist Intern @ <b>Amazon</b> <em>×2</em></span>
+      <span class="cred"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg>Ph.D. ECE, <b>University of Kentucky</b></span>
+    </div>
+    <p class="pitch reveal">I build vision and generative models that <b>learn from few labels</b>, <b>explain their decisions</b> and <b>scale to gigapixel images</b>, from first-author research at <b>MICCAI</b> and <b>IEEE ICIP</b> to generative AI systems at <b>Amazon</b>.</p>
+    <p class="rot reveal" aria-live="polite"><span class="rot-k">now building</span> <b id="rotWord">explainable AI</b><span class="rot-caret" aria-hidden="true"></span></p>
+    <div class="reveal"><span class="status"><i></i>Open to Research Scientist &amp; Applied Scientist roles</span></div>
+    <div class="actions reveal">
+      <a class="btn primary" href="#publications"><i class="bi bi-journal-text"></i>View my research</a>
+      <a class="btn" href="resume.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-arrow-down"></i>Download CV</a>
+      <a class="btn" href="#contact"><i class="bi bi-envelope"></i>Get in touch</a>
+    </div>
+    <div class="socials reveal">
+      <a href="https://scholar.google.com/citations?user=rjHK0qsAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="bi bi-mortarboard-fill"></i></a>
+      <a href="https://www.linkedin.com/in/lnadeeshak/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/lakmali240" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="mailto:lrathukohe@ucdavis.edu" aria-label="Email" title="Email"><i class="bi bi-envelope-fill"></i></a>
+    </div>
+  </div>
+  <a class="scroll-ind" href="#about" aria-label="Scroll to About"><i class="bi bi-chevron-double-down"></i></a>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">About me</div>
+      <h2>Data-efficient, <span class="g">explainable</span> AI</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="chips reveal">
+      <span><i class="bi bi-geo-alt-fill"></i>Current: <b>Davis, California</b></span>
+      <span><i class="bi bi-mortarboard-fill"></i>Ph.D.: <b>University of Kentucky, 2026</b></span>
+      <span><i class="bi bi-amazon"></i>Industry: <b>Amazon ×2 · Synopsys</b></span>
+      <span><i class="bi bi-people-fill"></i>Mentoring: <b>2 Ph.D. · 3 master&rsquo;s students</b></span>
+    </div>
+    <div class="about-grid">
+      <div class="card glow bio reveal">
+        <p>I'm a Postdoctoral Researcher at the <a href="https://aggiebrain.ucdavis.edu/" target="_blank" rel="noopener">University of California, Davis</a>, working with Prof. Chen-Nee Chuah (Electrical &amp; Computer Engineering) and Prof. Brittany N. Dugger (Pathology &amp; Laboratory Medicine). I build <strong>foundation-model and agentic vision&ndash;language systems</strong> for gigapixel brain pathology images, use <strong>explainable AI</strong> so pathologists can inspect and trust their predictions, and use <strong>active learning</strong> to spend expert labels where they matter most.</p>
+        <p>I earned my Ph.D. in Electrical and Computer Engineering at the University of Kentucky in the <a href="https://sites.google.com/view/dr-cheung" target="_blank" rel="noopener">Multimedia Information Analysis Lab</a> with Prof. Sen-ching Samson Cheung. My research is on <strong>resource-efficient machine learning</strong>: strong models from few labels, heavy class imbalance, expensive inference and gigapixel inputs, by combining prior knowledge with learned structure.</p>
+        <p>In industry, I built a diffusion-based <strong>generative AI pipeline</strong> with automated LLM evaluation and a <strong>multimodal classifier</strong> trained with active learning at <strong>Amazon</strong>, and spent three years as a component owner on verification software at <strong>Synopsys</strong>.</p>
+      </div>
+      <div class="card news reveal" style="transition-delay:.1s">
+        <h3><i class="bi bi-lightning-charge-fill"></i>Latest news</h3>
+        <ol>
+          <li><time datetime="2026-12">DEC 2026</time>Alzheimer's subgroup paper (CONTINUUM) submitted to <em>Neurobiology of Disease</em> and posted to <a href="https://arxiv.org/abs/2612.15587" target="_blank" rel="noopener">arXiv</a>.</li>
+          <li><time datetime="2026-11">NOV 2026</time><a href="https://arxiv.org/abs/2611.18678" target="_blank" rel="noopener">Not All Steps Matter (TASN)</a>, on concept removal in diffusion models, posted to arXiv.</li>
+          <li><time datetime="2026-10">OCT 2026</time>Started as a Postdoctoral Researcher at UC Davis.</li>
+          <li><time datetime="2026-09">SEP 2026</time>Defended my Ph.D. at the University of Kentucky.</li>
+          <li><time datetime="2026-06">JUN 2026</time>Dynamic Focal Attention accepted at MICCAI 2026.</li>
+          <li><time datetime="2025">SUMMER 2025</time>Returned to Amazon to build a generative AI pipeline.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="metrics">
+      <div class="card glow metric reveal"><div class="num"><span class="g" data-count="15.2" data-dec="1" data-prefix="+">+15.2</span><small>Dice</small></div><p>on the hardest tissue classes, in one training stage instead of two</p><span class="src">MICCAI 2026</span></div>
+      <div class="card glow metric reveal" style="transition-delay:.08s"><div class="num"><span class="g" data-count="62">62</span><small>% fewer labels</small></div><p>while keeping 98.7% of fully supervised Dice</p><span class="src">IEEE ICIP 2025</span></div>
+      <div class="card glow metric reveal" style="transition-delay:.16s"><div class="num"><span class="g" data-count="3450" data-sep="1">3,450</span><small>× faster</small></div><p>Bayesian inference than MCMC: 690 s down to 0.2 s</p><span class="src">J. Manufacturing Systems 2024</span></div>
+      <div class="card glow metric reveal" style="transition-delay:.24s"><div class="num"><span class="g" data-count="15">15</span><small>×+ faster</small></div><p>fitting than MCMC-based SuStaIn, with subgroups reproduced in two cohorts</p><span class="src">CONTINUUM 2026</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESEARCH ================= -->
+<section id="research">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Research</div>
+      <h2>What I <span class="g">build</span></h2>
+      <div class="bar"></div>
+      <p>Five threads that connect my academic and industry work.</p>
+    </div>
+    <div class="research">
+      <!-- 01 Label-efficient vision -->
+      <article class="card glow lift rcard wide reveal">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 160 100">
+            <rect class="frame" x="8" y="8" width="144" height="84" rx="9"/>
+            <path class="f" d="M38 64c-6-18 8-38 30-38s42 6 46 22-10 32-34 32-36-2-42-16z"/>
+            <path class="s" d="M38 64c-6-18 8-38 30-38s42 6 46 22-10 32-34 32-36-2-42-16z"/>
+            <g class="hollow"><circle cx="26" cy="26" r="2.2"/><circle cx="134" cy="24" r="2.2"/><circle cx="138" cy="76" r="2.2"/><circle cx="22" cy="78" r="2.2"/><circle cx="124" cy="50" r="2.2"/><circle cx="76" cy="16" r="2.2"/><circle cx="50" cy="84" r="2.2"/></g>
+            <g class="dot"><circle cx="58" cy="46" r="3.2"/><circle cx="96" cy="58" r="3.2"/><circle cx="74" cy="68" r="3.2"/></g>
+            <circle class="pulse" cx="88" cy="38" r="3.2"/>
+            <circle class="ring" cx="88" cy="38" r="9"/>
+            <path class="s thin" d="M97 31l14-11h22"/>
+            <text class="lbl" x="113" y="17">query</text>
+          </svg>
+        </div>
+        <div class="rbody">
+          <div class="rmeta"><span class="rnum">01</span><span class="rkind">Segmentation · Active learning</span></div>
+          <h3>Label-efficient vision with foundation models</h3>
+          <p>Active learning, self-supervision and class-difficulty-aware SAM decoders for segmentation with few labels and severe class imbalance.</p>
+          <div class="tags"><span>MICCAI 2026</span><span>ICIP 2025</span><span>Amazon 2024</span><span>UC Davis</span></div>
+        </div>
+      </article>
+
+      <!-- 02 Safe generative models -->
+      <article class="card glow lift rcard wide reveal" style="transition-delay:.08s">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 160 100">
+            <rect class="noise-fill" x="12" y="24" width="44" height="44" rx="6"/>
+            <rect class="frame" x="12" y="24" width="44" height="44" rx="6"/>
+            <rect class="half" x="42" y="18" width="48" height="48" rx="6"/>
+            <path class="s thin" d="M48 56l9-10 7 7 6-6 12 12"/>
+            <rect class="panel" x="76" y="12" width="54" height="54" rx="7"/>
+            <rect class="s" x="76" y="12" width="54" height="54" rx="7"/>
+            <circle class="s" cx="117" cy="25" r="4"/>
+            <path class="s" d="M82 58l14-17 10 10 8-8 13 15"/>
+            <path class="shield" d="M128 44l13 4.5v9.5c0 8.5-6 13.5-13 15.5-7-2-13-7-13-15.5v-9.5z"/>
+            <path class="s" d="M128 44l13 4.5v9.5c0 8.5-6 13.5-13 15.5-7-2-13-7-13-15.5v-9.5z"/>
+            <path class="s" d="M122.5 58.5l4 4 7.5-7.5"/>
+            <path class="axis" d="M14 86h118"/>
+            <g class="tick"><path d="M24 82v8"/><path d="M48 82v8"/><path d="M96 82v8"/><path d="M120 82v8"/></g>
+            <g class="tick on"><path d="M60 80v12"/><path d="M72 80v12"/><path d="M84 80v12"/></g>
+            <text class="lbl" x="136" y="89">t</text>
+          </svg>
+        </div>
+        <div class="rbody">
+          <div class="rmeta"><span class="rnum">02</span><span class="rkind">Diffusion · Safety</span></div>
+          <h3>Controllable and safe generative models</h3>
+          <p>Training-free concept removal that acts only at the diffusion timesteps that matter, plus generation pipelines with LoRA refinement and LLM-as-a-judge evaluation.</p>
+          <div class="tags"><span>TASN 2026</span><span>Amazon 2025</span></div>
+        </div>
+      </article>
+
+      <!-- 03 Explainable AI -->
+      <article class="card glow lift rcard reveal">
+        <span class="new-tag">NOW</span>
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 160 100">
+            <rect class="frame" x="10" y="10" width="96" height="74" rx="8"/>
+            <path class="f" d="M22 66c4-22 22-40 44-38s30 18 26 32-18 18-38 16-34-2-32-10z"/>
+            <path class="s thin" d="M22 66c4-22 22-40 44-38s30 18 26 32-18 18-38 16-34-2-32-10z"/>
+            <circle cx="62" cy="48" r="18" fill="url(#heat)"/>
+            <circle cx="40" cy="62" r="10" fill="url(#heat)" opacity=".7"/>
+            <circle class="glass" cx="112" cy="54" r="22"/>
+            <circle cx="112" cy="54" r="13" fill="url(#heat)"/>
+            <circle class="s" cx="112" cy="54" r="22"/>
+            <path class="s thick" d="M128 70l16 16"/>
+            <rect x="16" y="90" width="60" height="4" rx="2" fill="url(#heatbar)"/>
+          </svg>
+        </div>
+        <div class="rbody">
+          <div class="rmeta"><span class="rnum">03</span><span class="rkind">Explainability</span></div>
+          <h3>Explainable AI for high-stakes vision</h3>
+          <p>Making model decisions on gigapixel pathology images inspectable, so experts can verify what the model relies on.</p>
+          <div class="tags"><span>UC Davis</span></div>
+        </div>
+      </article>
+
+      <!-- 04 Agentic VLM -->
+      <article class="card glow lift rcard reveal" style="transition-delay:.08s">
+        <span class="new-tag">NOW</span>
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 160 100">
+            <g class="link"><path d="M66 44L36 24"/><path d="M66 56L36 76"/><path d="M94 44l30-20"/><path d="M94 56l30 20"/></g>
+            <rect class="panel" x="62" y="34" width="36" height="32" rx="9"/>
+            <rect class="s" x="62" y="34" width="36" height="32" rx="9"/>
+            <path class="s" d="M68 50c3-5 7-7.5 12-7.5s9 2.5 12 7.5c-3 5-7 7.5-12 7.5s-9-2.5-12-7.5z"/>
+            <circle class="dotc" cx="80" cy="50" r="3"/>
+            <rect class="node" x="14" y="12" width="26" height="22" rx="5"/><path class="s thin" d="M19 28l5-6 4 3 6-7"/>
+            <rect class="node" x="14" y="66" width="26" height="22" rx="5"/><path class="s thin" d="M20 72h14M20 77h14M20 82h9"/>
+            <rect class="node" x="120" y="12" width="26" height="22" rx="5"/><path class="s thin" d="M126 18h14v8h-8l-4 3v-3h-2z"/>
+            <rect class="node" x="120" y="66" width="26" height="22" rx="5"/><path class="s thin" d="M127 77l4 4 8-8"/>
+          </svg>
+        </div>
+        <div class="rbody">
+          <div class="rmeta"><span class="rnum">04</span><span class="rkind">Agents · VLMs</span></div>
+          <h3>Agentic vision&ndash;language systems</h3>
+          <p>VLM agents that plan, call tools and run whole-slide analysis across institutions, scanners and stains.</p>
+          <div class="tags"><span>UC Davis</span></div>
+        </div>
+      </article>
+
+      <!-- 05 Amortized inference -->
+      <article class="card glow lift rcard reveal" style="transition-delay:.16s">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 160 100">
+            <g class="dot"><circle cx="18" cy="30" r="2.4"/><circle cx="28" cy="46" r="2.4"/><circle cx="16" cy="58" r="2.4"/><circle cx="30" cy="70" r="2.4"/><circle cx="22" cy="40" r="2.4"/><circle cx="34" cy="56" r="2.4"/></g>
+            <path class="panel" d="M46 28l30 10v24l-30 10z"/>
+            <path class="s" d="M46 28l30 10v24l-30 10z"/>
+            <text class="lbl" x="50" y="54">q(z|x)</text>
+            <path class="s thin" d="M78 50h10"/><path class="s thin" d="M85 46l4 4-4 4"/>
+            <path class="axis" d="M94 82h58"/>
+            <path class="curve c1" d="M94 82c6 0 8-36 13-36s7 36 13 36"/>
+            <path class="curve c2" d="M106 82c6 0 9-50 15-50s9 50 15 50"/>
+            <path class="curve c3" d="M120 82c6 0 9-26 14-26s8 26 14 26"/>
+          </svg>
+        </div>
+        <div class="rbody">
+          <div class="rmeta"><span class="rnum">05</span><span class="rkind">Probabilistic ML</span></div>
+          <h3>Amortized inference and latent structure</h3>
+          <p>Variational and flow-based models that replace MCMC and find reproducible latent subgroups.</p>
+          <div class="tags"><span>JMS 2024</span><span>CONTINUUM 2026</span></div>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Experience</div>
+      <h2>Industry, research and <span class="g">education</span></h2>
+      <div class="bar"></div>
+    </div>
+
+    <div class="xp-group">
+      <h3 class="reveal"><span class="hico"><svg class="ico" aria-hidden="true"><use href="#i-brief"/></svg></span>Industry experience</h3>
+      <div class="xp-list">
+        <article class="card glow lift xp reveal">
+          <div class="logo amz"><i class="bi bi-amazon"></i></div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Applied Scientist Intern, Generative AI (return internship)</div><div class="xp-org"><a href="https://drive.google.com/file/d/100drPBm4xaMutCEzTO7jIBs12FER6bKM/view?usp=sharing" target="_blank" rel="noopener">Amazon, Merch on Demand</a> · Seattle, WA</div></div><span class="date">May &ndash; Aug 2025</span></div>
+            <p class="proj">AI-driven, audience-aware apparel visualization</p>
+            <ul>
+              <li><b>End-to-end generative system</b> that turns flat-lay T-shirt designs into context-aware on-model and lifestyle images. An LLM reads each design&rsquo;s text and artwork to infer its theme and target audience and writes scene prompts, a diffusion model generates the scene, and a model-agnostic virtual try-on stage transfers the exact design onto the model.</li>
+              <li><b>Automated quality control</b> that replaced manual review: LLM-based scene checks with automatic regeneration, then a try-on scorer fusing perceptual, structural, semantic and LLM-judge metrics with precision-optimized thresholds, so only high-fidelity images ship and most decisions need no human review.</li>
+              <li><b>Post-hoc LoRA refiner</b> that repairs near-miss try-on images (color, text, texture) instead of regenerating them. Trained on synthetic degraded/clean pairs; improves fidelity and cuts generation cost.</li>
+            </ul>
+            <div class="tags"><span>FLUX.1</span><span>Virtual try-on</span><span>LoRA</span><span>Amazon Bedrock</span><span>Claude</span><span>Nova Canvas</span><span>LLM-as-a-judge</span><span>Multi-GPU</span></div>
+          </div>
+        </article>
+        <article class="card glow lift xp reveal">
+          <div class="logo amz"><i class="bi bi-amazon"></i></div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Applied Scientist Intern, Multimodal ML</div><div class="xp-org"><a href="https://drive.google.com/file/d/1Vijxu4YPO94lDX6Z3HvjHC4_EyWlXFdA/view?usp=sharing" target="_blank" rel="noopener">Amazon, Merch on Demand</a> · Seattle, WA</div></div><span class="date">Jun &ndash; Aug 2024</span></div>
+            <p class="proj">Multimodal, multi-label theme recognition with active learning</p>
+            <ul>
+              <li><b>Multimodal multi-label classifier</b> that replaced single-label, title-keyword theme tagging. Fuses vision&ndash;language image embeddings with product text (title, description, bullets), substantially outperforming keyword matching and zero-shot baselines.</li>
+              <li><b>Automated active-learning loop</b> that selects low-confidence and uncategorized designs, labels them with image captioning plus LLM prompting, and estimates label quality without manual review by holding out known themes. It further improved accuracy and discovered new themes.</li>
+              <li>Invited back for a 2025 return internship.</li>
+            </ul>
+            <div class="tags"><span>CLIP</span><span>Multi-label</span><span>Active learning</span><span>RAM++</span><span>LLM labeling</span></div>
+          </div>
+        </article>
+        <article class="card glow lift xp reveal">
+          <div class="logo syn">S</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Applications Engineer II</div><div class="xp-org"><a href="https://drive.google.com/file/d/13hjDQrMQNEWVa9uJJIWTSHfQju84D8S5/view?usp=sharing" target="_blank" rel="noopener">Synopsys</a> · Sri Lanka</div></div><span class="date">Apr 2018 &ndash; Aug 2021</span></div>
+            <ul>
+              <li>Component owner for <b>SpyGlass Analyzer</b> and <b>VC SpyGlass Constraints</b>: validated static, CDC/RDC and design-constraint verification tools that semiconductor customers use to catch RTL bugs before tape-out.</li>
+              <li>Built a QoR benchmarking dashboard for VC SpyGlass Constraints, and led feature validation in a competitive customer evaluation the team won.</li>
+              <li><a href="https://drive.google.com/file/d/1_MZSkiSmyF6AS4XsGZUAop-Y7JkSkaE3/view?usp=sharing" target="_blank" rel="noopener">Three recognition awards in 2021</a>: Quarterly Innovation Award (2020-Q4), Team Above and Beyond, and Execution Excellence.</li>
+            </ul>
+            <div class="tags"><span>Static verification</span><span>RTL</span><span>SystemVerilog</span><span>Bash / Perl</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="xp-group">
+      <h3 class="reveal"><span class="hico"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span>Research experience</h3>
+      <div class="xp-list">
+        <article class="card glow lift xp reveal">
+          <div class="logo ucd">UCD</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Postdoctoral Researcher, AI for Digital Pathology</div><div class="xp-org"><a href="https://aggiebrain.ucdavis.edu/" target="_blank" rel="noopener">University of California, Davis</a> · Davis, CA</div></div><span class="date now">Oct 2026 &ndash; Present</span></div>
+            <ul>
+              <li>Lead development of <b>agentic vision&ndash;language and foundation-model systems</b> for quantitative analysis of gigapixel whole-slide brain images in Alzheimer's disease research.</li>
+              <li>Apply <b>explainable AI</b> so model predictions can be inspected and verified by pathologists.</li>
+              <li>Use <b>active learning</b> to direct expert annotation to the most informative slide regions, reducing labeling effort on gigapixel images.</li>
+              <li>Build whole-slide pipelines on multi-GPU HPC that generalize across institutions, scanners and stains.</li>
+            </ul>
+            <div class="tags"><span>VLMs</span><span>Agentic AI</span><span>Explainable AI</span><span>Active learning</span><span>Foundation models</span><span>Multi-GPU HPC</span></div>
+          </div>
+        </article>
+        <article class="card glow lift xp reveal">
+          <div class="logo uky">UK</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Graduate Research Assistant</div><div class="xp-org"><a href="https://sites.google.com/view/dr-cheung" target="_blank" rel="noopener">Multimedia Information Analysis Lab</a>, University of Kentucky</div></div><span class="date">Aug 2022 &ndash; Sep 2026</span></div>
+            <ul>
+              <li><b>Learning class difficulty (MICCAI 2026):</b> Dynamic Focal Attention, a learned per-class attention bias in a pathology SAM decoder that targets classes that are hard rather than merely rare; up to <b>+15.2 Dice</b> on difficult classes across three histopathology benchmarks, with no separate pre-training stage.</li>
+              <li><b>Label-efficient learning (IEEE ICIP 2025):</b> task-aligned active learning that rebuilds its acquisition space from the segmentation encoder every round, with a self-supervised warm start; <b>98.7%</b> of fully supervised Dice with <b>38.4%</b> of labels, fixing the cold start where uncertainty sampling falls below random.</li>
+              <li><b>Foundation models for gigapixel pathology:</b> adapted SAM-Path to brain whole-slide images from only 10 annotated slides (Dice <b>0.89</b> vs. 0.59 for the best zero-shot foundation model), then benchmarked SAM-Path, Path-SAM2 and SegFormer on 60 slides across magnification, patching and inference cost; built the slide tiling and reconstruction pipeline on A100 GPUs.</li>
+              <li><b>Latent structure discovery (CONTINUUM 2026):</b> amortized variational inference over continuous, monotone disease trajectories. Fit independently on two autopsy cohorts (485 cases), it recovered matching five-subtype solutions <b>15&times; faster</b> than MCMC-based SuStaIn, supported by a model-blind APOE-&epsilon;4 signal and replicated candidate SNPs.</li>
+              <li><b>Diffusion-model safety (TASN 2026):</b> co-developed training-free, timestep-adaptive concept removal for text-to-image diffusion models.</li>
+              <li>Built a gaze-tracking video pipeline with the UC Davis MIND Institute.</li>
+            </ul>
+            <div class="tags"><span>SAM / SAM-Path</span><span>Whole-slide imaging</span><span>Active learning</span><span>Variational inference</span><span>Diffusion</span><span>A100 GPUs</span></div>
+          </div>
+        </article>
+        <article class="card glow lift xp reveal">
+          <div class="logo uky">UK</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Graduate Research Assistant</div><div class="xp-org"><a href="https://manufai.engr.uky.edu/" target="_blank" rel="noopener">Smart Manufacturing Lab</a>, University of Kentucky</div></div><span class="date">Aug 2021 &ndash; Aug 2022</span></div>
+            <ul>
+              <li>Trained a conditional invertible neural network entirely on simulations from an expert stochastic battery-degradation model and inverted it at test time for posterior estimation. On NASA run-to-failure data: <b>690 s &rarr; 0.2 s</b> per trajectory (<b>3,450&times;</b> faster than MCMC) with lower prognosis error than MCMC and particle filtering (<b>J. Manufacturing Systems 2024</b>).</li>
+            </ul>
+            <div class="tags"><span>Normalizing flows</span><span>Bayesian inference</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="xp-group">
+      <h3 class="reveal"><span class="hico"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg></span>Education</h3>
+      <div class="xp-list">
+        <article class="card glow lift xp reveal">
+          <div class="logo uky">UK</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">Ph.D., Electrical and Computer Engineering</div><div class="xp-org">University of Kentucky · GPA 3.8/4.0</div></div><span class="date">2021 &ndash; 2026</span></div>
+            <p class="note">Dissertation: <em>Resource-Efficient Machine Learning Through the Balance of Prior Knowledge and Learned Structure</em> · Advisor: Prof. Sen-ching S. Cheung</p>
+          </div>
+        </article>
+        <article class="card glow lift xp reveal">
+          <div class="logo upd">UoP</div>
+          <div>
+            <div class="xp-head"><div><div class="xp-title">B.Sc. Eng., Electrical and Electronic Engineering</div><div class="xp-org">University of Peradeniya, Sri Lanka</div></div><span class="date">2013 &ndash; 2017</span></div>
+            <p class="note">Washington Accord accredited program</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PUBLICATIONS ================= -->
+<section id="publications">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Publications</div>
+      <h2>Papers, preprints and <span class="g">posters</span></h2>
+      <div class="bar"></div>
+      <p>Newest first, with links to the paper and code.</p>
+    </div>
+    <div class="filters reveal" role="group" aria-label="Filter publications">
+      <button type="button" data-f="all" aria-pressed="true">All<span class="count"></span></button>
+      <button type="button" data-f="first" aria-pressed="false">First author<span class="count"></span></button>
+      <button type="button" data-f="ml" aria-pressed="false">Vision &amp; generative AI<span class="count"></span></button>
+      <button type="button" data-f="poster" aria-pressed="false">Posters<span class="count"></span></button>
+    </div>
+    <article class="card glow pub reveal" data-tags="first ml">
+      <div class="thumb"><img src="assets/research/continuum2026.png" alt="CONTINUUM model overview" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-pre">Under review</span><span class="yr">2026</span></div>
+        <div class="pub-title">Quantitative Neuropathologic Lesion Measures Enable Identification of Subgroups with Frontal- or Occipital-Biased Neurofibrillary Tangle Distributions and Candidate Genetic Modifiers in Alzheimer's Disease</div>
+        <div class="pub-authors"><strong>R.M.L.N. Kumari</strong>, J. Zhu, Y. Katsumata, D.W. Fardo, R.K. Shahidehpour, S.-C.S. Cheung, P.T. Nelson</div>
+        <div class="pub-venue">Neurobiology of Disease (under review) · arXiv:2612.15587</div>
+        <div class="pub-result"><i class="bi bi-graph-up-arrow"></i><span>CONTINUUM, an amortized variational subtype-and-stage model: 5 subgroups reproduced across 2 cohorts (485 cases), under 10 min per fit vs. 2.5&ndash;3 h for SuStaIn.</span></div>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2612.15587" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i>arXiv</a><a href="https://github.com/lakmali240/continuum" target="_blank" rel="noopener"><i class="bi bi-github"></i>Code</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="ml">
+      <div class="thumb"><img src="assets/research/tasn2026.png" alt="TASN overview" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-pre">Preprint</span><span class="yr">2026</span></div>
+        <div class="pub-title">Not All Steps Matter: Temporally Adaptive Spectral Control for Concept Removal in Diffusion Models</div>
+        <div class="pub-authors">C.T. Bandara, <strong>R.M.L.N. Kumari</strong>, S.-C.S. Cheung</div>
+        <div class="pub-venue">arXiv:2611.18678</div>
+        <div class="pub-result"><i class="bi bi-graph-up-arrow"></i><span>Training-free, timestep-adaptive concept removal: lower attack success than uniform Spectral Nullification on 5 red-teaming benchmarks while recovering most of its image-quality loss.</span></div>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2611.18678" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i>arXiv</a><a href="https://github.com/chanakatb/TASN" target="_blank" rel="noopener"><i class="bi bi-github"></i>Code</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="first ml">
+      <div class="thumb"><img src="assets/research/miccai2026.png" alt="Dynamic Focal Attention overview" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-conf">Conference</span><span class="yr">2026</span></div>
+        <div class="pub-title">Learning Class Difficulty via Dynamic Focal Attention for Histopathology Segmentation</div>
+        <div class="pub-authors"><strong>R.M.L.N. Kumari</strong>, S.-C.S. Cheung</div>
+        <div class="pub-venue">MICCAI 2026, LNCS vol. 16891, Springer</div>
+        <div class="pub-result"><i class="bi bi-graph-up-arrow"></i><span>Learned per-class attention bias in a SAM decoder: up to +15.2 Dice on difficult classes, in one training stage instead of two.</span></div>
+        <div class="pub-links"><a href="https://papers.miccai.org/miccai-2026/paper/6050_paper.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i>MICCAI</a><a href="https://arxiv.org/abs/2604.13479" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i>arXiv</a><a href="https://github.com/lakmali240/DFA-Imbalance" target="_blank" rel="noopener"><i class="bi bi-github"></i>Code</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="first ml">
+      <div class="thumb"><img src="assets/research/icip2025.png" alt="Warm-start active learning overview" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-conf">Conference</span><span class="yr">2025</span></div>
+        <div class="pub-title">A Warmer Start to Active Learning with Adaptive Gaussian Mixture Models for Skin Lesion Segmentation</div>
+        <div class="pub-authors"><strong>R.M.L.N. Kumari</strong>, C.T. Bandara, C.-N. Chuah, S.-C.S. Cheung</div>
+        <div class="pub-venue">IEEE ICIP 2025, pp. 2247&ndash;2252</div>
+        <div class="pub-result"><i class="bi bi-graph-up-arrow"></i><span>98.7% of fully supervised Dice with 38.4% of the labels, solving the active-learning cold start.</span></div>
+        <div class="pub-links"><a href="https://doi.org/10.1109/ICIP55913.2025.11084666" target="_blank" rel="noopener"><i class="bi bi-link-45deg"></i>IEEE</a><a href="https://github.com/lakmali240/adaptive-gmmal-seg" target="_blank" rel="noopener"><i class="bi bi-github"></i>Code</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="ml">
+      <div class="thumb"><img src="assets/research/jnen2025.png" alt="Neuroanatomic segmentation of autopsy brain tissue" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-abs">Abstract</span><span class="yr">2025</span></div>
+        <div class="pub-title">Multicompartment Neuroanatomic Segmentation of Autopsy Brain Tissue Sections Using Deep Learning Methodologies</div>
+        <div class="pub-authors">T. Pearce, <strong>L. Nadeesha</strong>, A. Neltner, et al.</div>
+        <div class="pub-venue">Journal of Neuropathology &amp; Experimental Neurology, 84(6):494</div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="first">
+      <div class="thumb"><img src="assets/research/jms2024.png" alt="Battery degradation estimation with a conditional invertible network" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-jour">Journal</span><span class="yr">2024</span></div>
+        <div class="pub-title">Efficient Stochastic Parametric Estimation for Lithium-Ion Battery Performance Degradation Tracking and Prognosis</div>
+        <div class="pub-authors"><strong>R.M.L.N. Kumari</strong>, P. Wang</div>
+        <div class="pub-venue">Journal of Manufacturing Systems, vol. 75, pp. 270&ndash;277, Elsevier</div>
+        <div class="pub-result"><i class="bi bi-graph-up-arrow"></i><span>Conditional invertible network replaces MCMC: 3,450× faster (690 s to 0.2 s) with better prognosis accuracy.</span></div>
+        <div class="pub-links"><a href="https://doi.org/10.1016/j.jmsy.2024.03.017" target="_blank" rel="noopener"><i class="bi bi-link-45deg"></i>Elsevier</a><a href="https://github.com/lakmali240/CINN-for-battery-data" target="_blank" rel="noopener"><i class="bi bi-github"></i>Code</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="poster ml">
+      <div class="thumb"><img src="assets/research/semisam2024.png" alt="SemiSAM_Med poster" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-poster">Poster</span><span class="yr">2024</span></div>
+        <div class="pub-title">SemiSAM_Med: Class-Imbalanced Active Learning in Medical Image Segmentation via a Semi-Supervised SAM Model</div>
+        <div class="pub-venue">ECE Research Symposium, University of Kentucky</div>
+        <div class="pub-links"><a href="https://drive.google.com/file/d/1AYIqsJOXZnvXSdug8P29pqdEn_m95zhH/view?usp=sharing" target="_blank" rel="noopener"><i class="bi bi-easel"></i>Poster</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="poster ml">
+      <div class="thumb"><img src="assets/research/asd2023.png" alt="Eyes Speak Louder poster" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-poster">Poster</span><span class="yr">2023</span></div>
+        <div class="pub-title">Eyes Speak Louder: Computer Vision and Machine Learning Insights into Autism Spectrum Behaviors</div>
+        <div class="pub-venue">Commonwealth Computational Summit, University of Kentucky</div>
+        <div class="pub-links"><a href="https://drive.google.com/file/d/1vSHLyPcWEG39gSbqrPy3G9LnLAsm7KfP/view?usp=sharing" target="_blank" rel="noopener"><i class="bi bi-easel"></i>Poster</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="poster ml">
+      <div class="thumb"><img src="assets/research/salsmis2023.png" alt="SAL-SMIS poster" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-poster">Poster</span><span class="yr">2023</span></div>
+        <div class="pub-title">SAL-SMIS: Self-Supervised Active Learning for Semi-Supervised Medical Image Segmentation</div>
+        <div class="pub-venue">ECE Research Symposium, University of Kentucky</div>
+        <div class="pub-links"><a href="https://drive.google.com/file/d/1xthbtyfiKTPZkMPNKY4-nbohQHtwXeOi/view?usp=sharing" target="_blank" rel="noopener"><i class="bi bi-easel"></i>Poster</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="poster">
+      <div class="thumb"><img src="assets/research/cinn2023.png" alt="CINN battery degradation poster" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-poster">Poster</span><span class="yr">2023</span></div>
+        <div class="pub-title">Modeling and Prediction of Lithium-Ion Battery Degradation with CINN for Parameter Estimation</div>
+        <div class="pub-venue">Engineering Dean's Advisory Council Meeting, University of Kentucky</div>
+        <div class="pub-links"><a href="https://drive.google.com/file/d/1EWVs2_3B_YV5oAnTY8gWJubCy5nGuv_V/view?usp=sharing" target="_blank" rel="noopener"><i class="bi bi-easel"></i>Poster</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="first">
+      <div class="thumb"><img src="assets/research/sensors2021.png" alt="Textile defect detection" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-jour">Journal</span><span class="yr">2021</span></div>
+        <div class="pub-title">Sylvester Matrix Based Similarity Estimation Method for Automation of Defect Detection in Textile Fabrics</div>
+        <div class="pub-authors"><strong>R.M.L.N. Kumari</strong>, C.T. Bandara, M.B. Dissanayake</div>
+        <div class="pub-venue">Journal of Sensors, vol. 2021, Hindawi</div>
+        <div class="pub-links"><a href="https://doi.org/10.1155/2021/6625421" target="_blank" rel="noopener"><i class="bi bi-link-45deg"></i>Hindawi</a></div>
+      </div>
+    </article>
+
+    <article class="card glow pub reveal" data-tags="">
+      <div class="thumb"><img src="assets/research/mechatronics2020.png" alt="Underwater vehicle attitude control" loading="lazy"></div>
+      <div>
+        <div class="pub-meta"><span class="badge t-jour">Journal</span><span class="yr">2020</span></div>
+        <div class="pub-title">Vehicle-Fixed-Frame Adaptive Controller and Intrinsic Nonlinear PID Controller for Attitude Stabilization of a Complex-Shaped Underwater Vehicle</div>
+        <div class="pub-authors">C.T. Bandara, <strong>R.M.L.N. Kumari</strong>, D.H.S. Maithripala, D.A.A.C. Ratnaweera</div>
+        <div class="pub-venue">Journal of Mechatronics and Robotics, vol. 4</div>
+        <div class="pub-links"><a href="https://doi.org/10.3844/jmrsp.2020.254.264" target="_blank" rel="noopener"><i class="bi bi-link-45deg"></i>Publisher</a></div>
+      </div>
+    </article>
+    <p class="scholar-note reveal">Full list on <a href="https://scholar.google.com/citations?user=rjHK0qsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Skills</div>
+      <h2>What I <span class="g">work with</span></h2>
+      <div class="bar"></div>
+    </div>
+    <div class="skills">
+      <div class="card glow lift skill reveal"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-seg"/></svg></span><h3>Modeling</h3><div class="tags"><span>Computer vision</span><span>Segmentation</span><span>SAM</span><span>CLIP</span><span>Explainable AI</span><span>Active learning</span><span>Self-supervised</span><span>Variational inference</span><span>Normalizing flows</span></div></div>
+      <div class="card glow lift skill reveal" style="transition-delay:.06s"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg></span><h3>Generative &amp; multimodal</h3><div class="tags"><span>Diffusion (FLUX.1)</span><span>LoRA / PEFT</span><span>LLMs</span><span>VLMs</span><span>LLM-as-a-judge</span><span>Agentic AI</span><span>Concept removal</span></div></div>
+      <div class="card glow lift skill reveal" style="transition-delay:.12s"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></span><h3>Frameworks</h3><div class="tags"><span>PyTorch</span><span>TensorFlow</span><span>Hugging Face</span><span>Python</span><span>C/C++</span><span>SQL</span><span>MATLAB</span><span>R</span></div></div>
+      <div class="card glow lift skill reveal" style="transition-delay:.18s"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-gpu"/></svg></span><h3>Infrastructure</h3><div class="tags"><span>AWS SageMaker</span><span>Bedrock</span><span>EC2</span><span>Multi-GPU training</span><span>HPC</span><span>Docker</span><span>Git</span><span>Linux</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LEADERSHIP ================= -->
+<section id="leadership">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Leadership &amp; recognition</div>
+      <h2>Mentoring, service and <span class="g">honors</span></h2>
+      <div class="bar"></div>
+    </div>
+    <div class="lead">
+      <article class="card glow lift lcard reveal"><div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-mentor"/></svg></span><div><h3>Research Mentor</h3><div class="where">UC Davis · 2026 &ndash; Present</div></div></div><p>Mentoring 2 Ph.D. and 3 master's students in machine learning research.</p></article>
+      <article class="card glow lift lcard reveal" style="transition-delay:.06s"><div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-team"/></svg></span><div><h3>Assistant Director, GradSWE</h3><div class="where">University of Kentucky · 2023 &ndash; 2024</div></div></div><p>Helped lead the Graduate Society of Women Engineers.</p></article>
+      <article class="card glow lift lcard reveal" style="transition-delay:.12s"><div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-teach"/></svg></span><div><h3>Graduate Teaching Assistant</h3><div class="where">University of Kentucky · 2022 &ndash; 2023</div></div></div><p>Electrical and Computer Engineering courses.</p></article>
+      <article class="card glow lift lcard reveal"><div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-return"/></svg></span><div><h3>Amazon return internship</h3><div class="where">Amazon · 2025</div></div></div><p>Invited back as an Applied Scientist Intern after the 2024 internship.</p></article>
+      <article class="card glow lift lcard reveal" style="transition-delay:.06s"><div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg></span><div><h3><a class="plain" href="https://drive.google.com/file/d/1_MZSkiSmyF6AS4XsGZUAop-Y7JkSkaE3/view?usp=sharing" target="_blank" rel="noopener">Three Synopsys recognition awards</a></h3><div class="where">Synopsys · 2021</div></div></div><p>Winner of the 2020-Q4 Quarterly Innovation Award for a QoR dashboard for VC SpyGlass Constraints, plus Team Above and Beyond and Execution Excellence awards.</p></article>
+      <article class="card glow lift lcard reveal" style="transition-delay:.12s"><div class="top"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-present"/></svg></span><div><h3>Invited poster presentation</h3><div class="where">Engineering Dean's Advisory Council · 2023</div></div></div><p>Presented battery degradation research to the University of Kentucky Dean's Advisory Council.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CV ================= -->
+<section id="cv">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Curriculum vitae</div>
+      <h2>My <span class="g">CV</span></h2>
+      <div class="bar"></div>
+    </div>
+    <div class="card glow cv-card reveal">
+      <div class="cv-left"><span class="gicon"><svg class="ico" aria-hidden="true"><use href="#i-cv"/></svg></span><div><h3>Lakmali Nadeesha Kumari, Ph.D.</h3><p>Two-page CV · updated December 2026</p></div></div>
+      <div class="cv-actions">
+        <a class="btn" href="resume.pdf" target="_blank" rel="noopener"><i class="bi bi-eye"></i>View</a>
+        <a class="btn primary" href="resume.pdf" download="Lakmali_Kumari_CV.pdf"><i class="bi bi-download"></i>Download PDF</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Gallery</div>
+      <h2>Moments from the <span class="g">journey</span></h2>
+      <div class="bar"></div>
+    </div>
+    <div class="gallery reveal">
+      <button class="gal-btn prev" type="button" aria-label="Previous photos"><i class="bi bi-chevron-left"></i></button>
+      <div class="track" id="track">
+        <figure class="shot"><img src="assets/hero/hero5.jpeg" alt="Lakmali at Amazon headquarters, Seattle" loading="lazy"><figcaption><b>Amazon, Seattle</b>Applied Scientist Intern, summer 2025</figcaption></figure>
+        <figure class="shot"><img src="assets/hero/hero2.jpeg" alt="Lakmali at IEEE ICIP 2025 in Anchorage" loading="lazy"><figcaption><b>IEEE ICIP 2025</b>Anchorage, Alaska</figcaption></figure>
+        <figure class="shot"><img src="assets/hero/hero6.jpeg" alt="Lakmali at Amazon headquarters, Seattle" loading="lazy"><figcaption><b>Amazon, Seattle</b>Applied Scientist Intern, summer 2024</figcaption></figure>
+        <figure class="shot"><img src="assets/hero/hero8_department.jpeg" alt="Lakmali at the department symposium" loading="lazy"><figcaption><b>Department Symposium 2026</b>University of Kentucky</figcaption></figure>
+        <figure class="shot"><img src="assets/hero/hero7.jpeg" alt="Lakmali presenting at the Engineering Dean's Advisory Council" loading="lazy"><figcaption><b>Engineering Dean's Advisory Council</b>University of Kentucky</figcaption></figure>
+      </div>
+      <button class="gal-btn next" type="button" aria-label="Next photos"><i class="bi bi-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="sec-title reveal">
+      <div class="kicker">Contact</div>
+      <h2>Let's <span class="g">connect</span></h2>
+      <div class="bar"></div>
+      <p>Hiring for vision, generative or explainable AI research, or interested in a collaboration? I'd be glad to hear from you.</p>
+    </div>
+    <div class="contact">
+      <div class="card glow cinfo reveal">
+        <h3>Contact details</h3>
+        <p>Email is the fastest way to reach me.</p>
+        <div class="crow"><span class="ic"><i class="bi bi-envelope-fill"></i></span><div><div class="k">EMAIL</div><a class="v" id="emailText" href="mailto:lrathukohe@ucdavis.edu">lrathukohe@ucdavis.edu</a></div><button class="copy" type="button" id="copyEmail">Copy</button></div>
+        <div class="crow"><span class="ic"><i class="bi bi-geo-alt-fill"></i></span><div><div class="k">LOCATION</div><div class="v">Davis, California</div></div></div>
+        <div class="crow"><span class="ic"><i class="bi bi-linkedin"></i></span><div><div class="k">LINKEDIN</div><a class="v" href="https://www.linkedin.com/in/lnadeeshak/" target="_blank" rel="noopener">linkedin.com/in/lnadeeshak</a></div></div>
+        <div class="crow"><span class="ic"><i class="bi bi-github"></i></span><div><div class="k">GITHUB</div><a class="v" href="https://github.com/lakmali240" target="_blank" rel="noopener">github.com/lakmali240</a></div></div>
+        <div class="crow"><span class="ic"><i class="bi bi-mortarboard-fill"></i></span><div><div class="k">GOOGLE SCHOLAR</div><a class="v" href="https://scholar.google.com/citations?user=rjHK0qsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Publications and citations</a></div></div>
+      </div>
+      <form class="card glow cform reveal" id="cform" style="transition-delay:.08s">
+        <h3>Send a message</h3>
+        <div class="row2">
+          <label>Name<input name="name" type="text" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        </div>
+        <label>Subject<input name="subject" type="text"></label>
+        <label>Message<textarea name="message" required></textarea></label>
+        <button class="btn primary" type="submit"><i class="bi bi-send-fill"></i>Send message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>© <span id="year">2026</span> Lakmali Nadeesha Kumari · Davis, California</footer>
+
+<script>
+(function () {
+  document.body.classList.remove('no-js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+
+  /* Theme toggle */
+  var tbtn = document.getElementById('themeToggle');
+  function icon() { tbtn.innerHTML = root.getAttribute('data-theme') === 'dark' ? '<i class="bi bi-sun"></i>' : '<i class="bi bi-moon-stars"></i>'; }
+  icon();
+  tbtn.addEventListener('click', function () {
+    var n = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', n); localStorage.setItem('theme-mode-v4', n); icon();
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* Mobile menu */
+  var mb = document.getElementById('menuBtn'), mm = document.getElementById('mobileMenu');
+  mb.addEventListener('click', function () { var o = mm.classList.toggle('open'); mb.setAttribute('aria-expanded', String(o)); mb.innerHTML = o ? '<i class="bi bi-x-lg"></i>' : '<i class="bi bi-list"></i>'; });
+  mm.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { mm.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); mb.innerHTML = '<i class="bi bi-list"></i>'; }); });
+
+  /* Nav background, scroll progress, active link */
+  var nav = document.getElementById('nav'), bar = document.getElementById('progress');
+  var links = document.querySelectorAll('.nav-links a');
+  var ids = ['about', 'research', 'experience', 'publications', 'skills', 'leadership', 'cv', 'gallery', 'contact'];
+  var secs = ids.map(function (id) { return document.getElementById(id); });
+  function onScroll() {
+    nav.classList.toggle('scrolled', scrollY > 40);
+    var h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%';
+    var y = scrollY + innerHeight * 0.3, cur = '';
+    secs.forEach(function (s) { if (s && s.offsetTop <= y) cur = s.id; });
+    links.forEach(function (l) { l.classList.toggle('active', l.getAttribute('href') === '#' + cur); });
+  }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* Reveal on scroll */
+  var revs = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) { revs.forEach(function (r) { r.classList.add('in'); }); }
+  else {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    revs.forEach(function (r) { io.observe(r); });
+  }
+
+  /* Typewriter greeting */
+  var t1 = document.getElementById('t1'), t2 = document.getElementById('t2');
+  var s1 = "Hi, I'm ", s2 = 'Lakmali Nadeesha!';
+  if (reduce) { t1.textContent = s1; t2.textContent = s2; }
+  else {
+    var i = 0;
+    (function type() {
+      if (i < s1.length) t1.textContent = s1.slice(0, ++i);
+      else if (i < s1.length + s2.length) t2.textContent = s2.slice(0, ++i - s1.length);
+      else return;
+      setTimeout(type, i < s1.length ? 65 : 95);
+    })();
+  }
+
+  /* Rotating focus word */
+  var words = ['explainable AI', 'agentic vision–language systems', 'foundation models for pathology', 'safe generative models', 'label-efficient learning'];
+  var wEl = document.getElementById('rotWord');
+  if (!reduce) {
+    var wi = 0, ci = words[0].length, del = true;
+    setTimeout(function tick() {
+      if (del) { ci--; if (ci <= 0) { del = false; wi = (wi + 1) % words.length; ci = 0; } }
+      else { ci++; if (ci >= words[wi].length) { del = true; wEl.textContent = words[wi]; return setTimeout(tick, 2200); } }
+      wEl.textContent = words[wi].slice(0, ci) || ' ';
+      setTimeout(tick, del ? 35 : 65);
+    }, 3200);
+  }
+
+  /* Count-up metrics */
+  function fmt(v, el) {
+    var d = +(el.dataset.dec || 0), s = v.toFixed(d);
+    if (el.dataset.sep) s = Number(s).toLocaleString('en-US');
+    return (el.dataset.prefix || '') + s;
+  }
+  if (!reduce && 'IntersectionObserver' in window) {
+    var co = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return; co.unobserve(e.target);
+        var el = e.target, to = +el.dataset.count, t0 = null;
+        function step(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400), k = 1 - Math.pow(1 - p, 3); el.textContent = fmt(to * k, el); if (p < 1) requestAnimationFrame(step); }
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('[data-count]').forEach(function (n) { co.observe(n); });
+  }
+
+  /* Cursor glow on cards */
+  document.querySelectorAll('.glow').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  /* Image fallbacks */
+  document.querySelectorAll('.thumb img').forEach(function (img) {
+    function swap() { var t = img.parentNode; t.classList.add('empty'); t.innerHTML = '<i class="bi bi-image"></i>'; }
+    if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener('error', swap);
+  });
+  document.querySelectorAll('.shot img').forEach(function (img) {
+    img.addEventListener('error', function () { img.closest('.shot').remove(); });
+  });
+
+  /* Gallery arrows + autoplay */
+  var track = document.getElementById('track');
+  function step(dir) {
+    var card = track.querySelector('.shot'); if (!card) return;
+    var w = card.getBoundingClientRect().width + 20;
+    var atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+    if (dir > 0 && atEnd) track.scrollTo({ left: 0 }); else track.scrollBy({ left: dir * w });
+  }
+  document.querySelector('.gal-btn.prev').addEventListener('click', function () { step(-1); });
+  document.querySelector('.gal-btn.next').addEventListener('click', function () { step(1); });
+  var gt = null;
+  function play() { clearInterval(gt); if (!reduce) gt = setInterval(function () { step(1); }, 5000); }
+  track.addEventListener('mouseenter', function () { clearInterval(gt); });
+  track.addEventListener('mouseleave', play);
+  track.addEventListener('touchstart', function () { clearInterval(gt); }, { passive: true });
+  play();
+
+  /* Publication filter with counts */
+  var pubs = document.querySelectorAll('.pub'), fbtns = document.querySelectorAll('.filters button');
+  function has(p, f) { return f === 'all' || (p.dataset.tags || '').split(' ').indexOf(f) !== -1; }
+  fbtns.forEach(function (b) {
+    var f = b.dataset.f, n = 0; pubs.forEach(function (p) { if (has(p, f)) n++; });
+    b.querySelector('.count').textContent = n;
+    b.addEventListener('click', function () {
+      fbtns.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      pubs.forEach(function (p) { p.hidden = !has(p, f); if (!p.hidden) p.classList.add('in'); });
+    });
+  });
+
+  /* Copy email */
+  var cb = document.getElementById('copyEmail'), et = document.getElementById('emailText');
+  cb.addEventListener('click', function () {
+    var v = et.textContent.trim();
+    function sel() { var r = document.createRange(); r.selectNodeContents(et); var s = getSelection(); s.removeAllRanges(); s.addRange(r); cb.textContent = 'Selected'; }
+    try { navigator.clipboard.writeText(v).then(function () { cb.textContent = 'Copied ✓'; setTimeout(function () { cb.textContent = 'Copy'; }, 1800); }, sel); } catch (e) { sel(); }
+  });
+
+  /* Contact form: opens the visitor's email app with the message filled in */
+  document.getElementById('cform').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target, subj = f.subject.value || ('Message from ' + f.name.value);
+    var body = f.message.value + '\n\n' + f.name.value + '\n' + f.email.value;
+    location.href = 'mailto:lrathukohe@ucdavis.edu?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
